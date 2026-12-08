@@ -100,16 +100,16 @@ const ph = (img, tint = "", cap = "", credit = "") =>
 
 /* ---------- карточка вуза ---------- */
 function ticket(u, i = 0) {
-  return `<a class="panel ucard" href="${uniHref(u.id)}" data-uni="${u.id}">
+  return `<a class="panel ucard M_UniversityCard" href="${uniHref(u.id)}" data-uni="${u.id}">
     ${ph(uniImg(u.id), TINTS[i % TINTS.length], `${u.city}, ${u.country}`, uniCredit(u))}
-    <div class="ucard__body"><h3 class="ucard__name">${esc(u.name)}</h3>
-      <div class="ucard__data"><span class="price">${fee(u)}</span><span class="ucard__ielts">IELTS ${ielts(u)}</span></div></div></a>`;
+    <div class="ucard__body W_CardBody"><h3 class="ucard__name A_CardHeading">${esc(u.name)}</h3>
+      <div class="ucard__data C_CardMetadata"><span class="price A_PriceBadge">${fee(u)}</span><span class="ucard__ielts A_Score">IELTS ${ielts(u)}</span></div></div></a>`;
 }
 
 /* ---------- карточки статей ---------- */
-const articleCard = (a, i = 0) => `<a class="panel rays ${TONES[i % TONES.length]} acard" href="${artHref(a.id)}">
-  <span class="cap cap--ink">${a.rubric}</span><h3 class="acard__title">${esc(a.title)}</h3>
-  <span class="acard__meta">${a.read} мин · читать →</span></a>`;
+const articleCard = (a, i = 0) => `<a class="panel rays ${TONES[i % TONES.length]} acard M_ArticleCard" href="${artHref(a.id)}">
+  <span class="cap cap--ink A_Badge">${a.rubric}</span><h3 class="acard__title A_CardHeading">${esc(a.title)}</h3>
+  <span class="acard__meta A_TextLink">${a.read} мин · читать →</span></a>`;
 const articleFeature = a => `<a class="panel feature" href="${artHref(a.id)}">
   ${ph(artImg(a), "ph--pink", `Главное · ${a.read} мин`)}
   <div class="feature__text"><h2 class="feature__title">${esc(a.title)}</h2><p>${esc(a.lead)}</p><span class="more">Читать →</span></div></a>`;
@@ -352,7 +352,7 @@ pages.article = () => {
   root.innerHTML = `
   <header class="ahead">
     <nav class="crumbs"><a href="${url("articles.html")}">Статьи</a><span>/</span><a href="${url("articles.html")}?rubric=${encodeURIComponent(a.rubric)}">${a.rubric}</a></nav>
-    <span class="cap cap--ink">${a.rubric} · ${a.read} ${plural(a.read, "минута", "минуты", "минут")}</span>
+    <span class="cap cap--ink A_Badge">${a.rubric} · ${a.read} ${plural(a.read, "минута", "минуты", "минут")}</span>
     <h1 class="ahead__title">${esc(a.title)}</h1>
     <p class="lead">${esc(a.lead)}</p>
     <span class="ahead__by">${esc(a.author)} · ${fmtDate(a.date)}</span>
@@ -373,7 +373,7 @@ pages.article = () => {
   enhanceTerms($("#art-body"));
   const i = ARTICLES.indexOf(a);
   const next = [1, 2, 3].map(k => ARTICLES[(i + k) % ARTICLES.length]);
-  $("#art-next").innerHTML = `<h2>Читайте также</h2><div class="readalso__list">${next.map(x => `<a class="readalso__item" href="${artHref(x.id)}"><span class="cap cap--ink">${x.rubric}</span><b>${esc(x.title)}</b><span>→</span></a>`).join("")}</div>`;
+  $("#art-next").innerHTML = `<h2>Читайте также</h2><div class="readalso__list">${next.map(x => `<a class="readalso__item" href="${artHref(x.id)}"><span class="cap cap--ink A_Badge">${x.rubric}</span><b>${esc(x.title)}</b><span>→</span></a>`).join("")}</div>`;
 };
 
 /* ---------- словарь ---------- */

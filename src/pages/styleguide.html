@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Цвета, шрифты и компоненты айдентики ЗАГРАНИ.">
+  <link rel="icon" href="/images/brand-frog.svg" type="image/svg+xml">
+  <title>Стайлгайд — ЗАГРАНЬ</title>
+  <script type="module" src="../javascripts/styleguide.js"></script>
+</head>
+<body>
+  <main class="container W_Container guide">
+    <header class="guide__header">
+      <a class="logo A_BrandLogo" href="../index.html"><img class="logo__mark" src="/images/brand-frog.svg" alt="" width="44" height="44"><span class="logo__word">ЗАГРАНЬ</span></a>
+      <a class="link A_TextLink" href="../index.html">На главную</a>
+    </header>
+    <h1 class="h1 A_DisplayHeading">Стайлгайд</h1>
+    <nav class="C_NavigationLinks guide__nav" aria-label="Разделы стайлгайда">
+      <a href="#foundations">Основы</a><a href="#atoms">Атомы</a><a href="#molecules">Молекулы</a><a href="#collections">Группы</a><a href="#wrappers">Обёртки</a><a href="#organisms">Организмы</a>
+    </nav>
+    <section id="foundations" class="guide__section">
+      <h2 class="h2">Цвет и типографика</h2>
+      <ul class="guide__palette" aria-label="Цвета">
+        <li><span style="--swatch:var(--paper)"></span><code>paper</code><span>#F9F2D9</span></li>
+        <li><span style="--swatch:var(--ink)"></span><code>ink</code><span>#17372B</span></li>
+        <li><span style="--swatch:var(--pink)"></span><code>pink</code><span>#EF87AC</span></li>
+        <li><span style="--swatch:var(--mint)"></span><code>yellow</code><span>#EFF098</span></li>
+        <li><span style="--swatch:var(--white)"></span><code>white</code><span>#FFFCED</span></li>
+        <li><span style="--swatch:var(--green)"></span><code>green</code><span>#315942</span></li>
+        <li><span style="--swatch:var(--muted)"></span><code>muted</code><span>#475E50</span></li>
+      </ul>
+      <p class="h3">Rubik Black · заголовки</p>
+      <p class="lead">Golos Text · тексты, подписи и поля формы</p>
+    </section>
+    <section id="atoms" class="guide__section">
+      <h2 class="h2">A · Атомы</h2>
+      <div class="guide__examples">
+        <div class="guide__example">
+          <button type="button" class="btn btn--primary A_Button A_Button--primary">Подобрать вуз</button>
+          <button type="button" class="btn A_Button">Читать статьи</button>
+          <button type="button" class="btn A_Button" disabled>Недоступно</button>
+          <code>A_Button</code>
+        </div>
+        <div class="guide__example">
+          <span class="cap A_Badge">Документы</span>
+          <span class="price A_PriceBadge">€3 893 / год</span>
+          <a class="more A_TextLink" href="universities.html">Все вузы →</a>
+          <code>A_Badge · A_PriceBadge · A_TextLink</code>
+        </div>
+        <div class="guide__example">
+          <label for="guide-email">Твоя почта</label>
+          <input class="input A_TextInput" id="guide-email" type="email" placeholder="name@example.com">
+          <label for="guide-message">Вопрос</label>
+          <textarea class="textarea A_TextArea" id="guide-message" placeholder="Твой вопрос или идея"></textarea>
+          <code>A_TextInput · A_TextArea</code>
+        </div>
+      </div>
+    </section>
+    <section id="molecules" class="guide__section">
+      <h2 class="h2">M · Молекулы</h2>
+      <div class="guide__examples">
+        <div class="guide__example">
+          <a class="panel ucard M_UniversityCard" href="university.html?id=polimi">
+            <div class="ph ph--pink"><div class="ph__img" style="background-image:url(../images/unis/polimi.jpg)"></div><span class="cap A_Badge">Милан, Италия</span></div>
+            <div class="ucard__body W_CardBody"><h3 class="ucard__name A_CardHeading">Politecnico di Milano</h3><div class="ucard__data C_CardMetadata"><span class="price A_PriceBadge">€3 893 / год</span><span class="ucard__ielts A_Score">IELTS 6.0</span></div></div>
+          </a>
+          <code>M_UniversityCard</code>
+        </div>
+        <div class="guide__example">
+          <a class="panel panel--mint acard M_ArticleCard" href="articles/ielts-russia.html">
+            <span class="cap cap--ink A_Badge">Экзамены</span><h3 class="acard__title A_CardHeading">Где сдать IELTS, если ты из России</h3>
+            <span class="acard__meta A_TextLink">Читать →</span>
+          </a>
+          <code>M_ArticleCard</code>
+        </div>
+        <div class="guide__example">
+          <div class="panel panel--pink stat M_Stat"><span class="stat__num A_StatValue">141</span><span class="cap A_Badge">вуз в базе</span></div>
+          <code>M_Stat</code>
+        </div>
+      </div>
+    </section>
+    <section id="collections" class="guide__section">
+      <h2 class="h2">C · Группы</h2>
+      <p>Один ряд связанных действий или повторяющихся карточек.</p>
+      <div class="hero__btns C_HeroActions">
+        <a class="btn btn--primary A_Button A_Button--primary" href="tests/match.html">Подобрать вуз</a>
+        <a class="btn A_Button" href="articles.html">Читать статьи</a>
+      </div><code>C_HeroActions</code>
+    </section>
+    <section id="wrappers" class="guide__section">
+      <h2 class="h2">W · Обёртки</h2>
+      <div class="guide__outline W_Container" data-layout-example>
+        <div class="guide__layout W_HeroAside"><div></div><div></div></div>
+      </div>
+      <p>Внешняя обёртка задаёт ширину и поля. Внутренняя — порядок и интервалы между элементами.</p>
+      <button class="btn btn--sm A_Button" type="button" data-layout-toggle aria-pressed="true">Скрыть границы сетки</button>
+      <p><code>W_Container · W_HeroAside</code></p>
+    </section>
+    <section id="organisms" class="guide__section">
+      <h2 class="h2">O · Организмы</h2>
+      <section class="panel panel--green cta O_MatchBanner">
+        <div class="cta__text W_MatchCopy">
+          <h3 class="cta__title">Не знаешь, куда поступать?</h3>
+          <p>Ответь на 7 вопросов и посмотри, какие вузы подходят.</p>
+          <a class="btn A_Button" href="tests/match.html">Пройти тест</a>
+        </div>
+        <span class="burst A_HighlightBadge">Всего 2 минуты</span>
+      </section>
+      <p><code>O_MatchBanner</code></p>
+    </section>
+  </main>
+</body>
+</html>

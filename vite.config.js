@@ -11,6 +11,7 @@ const allChunks = ['/javascripts/index.js', '/javascripts/allStyles.js']
 
 const pages = {
   main: { file: 'index.html', chunks: allChunks },
+  styleguide: { file: 'pages/styleguide.html', chunks: [] },
 
   // разделы
   universities: { file: 'pages/universities.html', chunks: allChunks },

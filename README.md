@@ -9,6 +9,13 @@
 - Прототип: [figma.com/proto/V4pHlkrNFszzDCHklpWUcg](https://www.figma.com/proto/V4pHlkrNFszzDCHklpWUcg?node-id=711-7786)
 - Исследование в FigJam: [figma.com/board/bSmRqusCqfIgL15LNzVYI8](https://www.figma.com/board/bSmRqusCqfIgL15LNzVYI8)
 
+## UI-кит и стайлгайд
+
+- [UI-кит в Figma](https://www.figma.com/design/V4pHlkrNFszzDCHklpWUcg/?node-id=956-2245)
+- Страница стайлгайда: `src/pages/styleguide.html`, ссылка есть в футере главной.
+- Имена в Figma совпадают с классами в HTML: `A_Button` (атом), `M_UniversityCard` (молекула), `C_ArticleCards` (группа), `W_HeroAside` (обёртка), `O_Hero` (организм).
+- Прежние классы остаются совместимыми с общими стилями, адаптивом и существующими сценариями JavaScript.
+
 ## Команда
 
 | Участник | Что делал(а) |

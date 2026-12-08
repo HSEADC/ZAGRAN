@@ -1,0 +1,1 @@
+import"./udf-CV3idJct.js";const t=document.querySelector("[data-layout-toggle]"),o=document.querySelector("[data-layout-example]");t.addEventListener("click",()=>{const e=t.getAttribute("aria-pressed")!=="true";t.setAttribute("aria-pressed",String(e)),o.dataset.boundaries=e?"on":"off",t.textContent=e?"Скрыть границы сетки":"Показать границы сетки"});
